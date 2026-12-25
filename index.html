@@ -6,18 +6,18 @@
 <title>VAJRA — Writer &amp; Director</title>
 <meta name="description" content="VAJRA (Rajesh Sahu) — Telugu writer and director. Director of the award-winning short film MATTI, developing the feature SPARSHA.">
 <meta property="og:title" content="VAJRA — Writer &amp; Director">
-<meta property="og:description" content="Telugu writer-director. Watch MATTI, winner of Best Short Film at the Mumbai International Cine Awards 2026. Discover SPARSHA, a feature in development.">
-<meta property="og:image" content="https://vajra-rosy.vercel.app/img/og-share.jpg">
-<meta property="og:image:secure_url" content="https://vajra-rosy.vercel.app/img/og-share.jpg">
+<meta property="og:description" content="Telugu writer-director. Watch MATTI, winner of Best Short Film at the Mumbai International Cine Awards 2026. Discover SPARSHA, a folklore love story: script ready, seeking a producing partner.">
+<meta property="og:image" content="https://vajradirector.vercel.app/img/og-share.jpg">
+<meta property="og:image:secure_url" content="https://vajradirector.vercel.app/img/og-share.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MATTI, a Telugu short film by VAJRA, winner of Best Short Film at the Mumbai International Cine Awards 2026">
 <meta property="og:site_name" content="VAJRA">
-<meta property="og:url" content="https://vajra-rosy.vercel.app/">
+<meta property="og:url" content="https://vajradirector.vercel.app/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://vajra-rosy.vercel.app/">
+<link rel="canonical" href="https://vajradirector.vercel.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23F3EEE3'/%3E%3Ctext x='32' y='47' font-family='Courier New,monospace' font-weight='700' font-size='46' text-anchor='middle' fill='%23C8321E'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -145,6 +145,17 @@ h2.big{font-family:var(--mono);font-weight:700;font-size:clamp(28px,3.6vw,44px);
 .stamp.brass:hover{background:var(--brass);color:var(--night)}
 .night .note{color:var(--brass)}
 
+.sp-status{color:var(--brass) !important;font-weight:700}
+.theatre{border:1px solid var(--brass);padding:clamp(24px,4vw,44px);margin-top:64px}
+.theatre h3{color:var(--brass);font-size:clamp(22px,2.6vw,30px);line-height:1.25;letter-spacing:.06em;margin:0 0 14px}
+.theatre p{font-size:20px;max-width:900px;margin:0}
+.theatre dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:32px 0 0}
+.theatre dl div{border-top:1px solid #34483F;padding-top:12px}
+.theatre dt{color:var(--brass);font-weight:700;font-size:14px;letter-spacing:.12em}
+.theatre dd{margin:6px 0 0;font-size:16px;color:#D3D8CF}
+.ask{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.ask .alt{color:var(--night-ink);font-size:15px;text-underline-offset:3px;padding:6px 0}
+
 /* development */
 .dev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .titlepage{background:var(--paper-2);border:1px solid var(--rule);box-shadow:0 8px 22px rgba(27,26,24,.1);padding:28px 32px 32px}
@@ -208,7 +219,9 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
   .sc-no{display:none}
   .scene::before{display:none}
   .two,.matti-grid,.sp-grid,.contact,.dev{grid-template-columns:minmax(0,1fr)}
-  .trio,.pair,.notes3,.concepts,.concepts.four,.others{grid-template-columns:minmax(0,1fr)}
+  .trio,.pair,.notes3,.concepts,.others{grid-template-columns:minmax(0,1fr)}
+  .concepts.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
+  .concepts.four figcaption{font-size:11px;letter-spacing:.06em}
   .other{grid-template-columns:120px minmax(0,1fr)}
   .bts{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
   .facts{grid-template-columns:minmax(0,1fr)}
@@ -223,10 +236,15 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
   .redline{margin-left:-22px;margin-right:-22px}
   .hero-film{margin-left:-22px;margin-right:-22px}
   .nav ul a{padding:8px 8px;font-size:13px}
+  .theatre dl{grid-template-columns:minmax(0,1fr);gap:20px}
+  .theatre p{font-size:18px}
 }
 @media (max-width: 520px){
   .bts{grid-template-columns:minmax(0,1fr)}
-  .nav ul{width:100%;overflow-x:auto;flex-wrap:nowrap}
+  .nav ul{width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav-in{padding:12px 16px;gap:12px}
+  .nav ul a.nav-cta{position:absolute;top:8px;right:16px;margin:0;min-height:0}
   .laurel .t{width:150px}
   .nav ul a{white-space:nowrap}
 }
@@ -252,13 +270,13 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
 
 <main id="top">
 
-<!-- 1 · HERO -->
+<!-- HERO -->
 <header class="scene hero">
   <span class="sc-no l" aria-hidden="true">1</span><span class="sc-no r" aria-hidden="true">1</span>
   <div class="wrap">
     <p style="margin:0 0 18px">FADE IN:</p>
     <p class="slug">EXT. TELUGU CINEMA — FIRST LIGHT</p>
-    <p class="action">Telugu storytelling · MATTI (2026) · SPARSHA — feature in development.</p>
+    <p class="action">Telugu storytelling · MATTI (2026) · SPARSHA — feature, script ready.</p>
 
     <div class="title-block">
       <h1>VAJRA<svg aria-hidden="true" viewBox="0 0 760 230" preserveAspectRatio="none"><path d="M40 120 C 40 30, 700 10, 725 105 C 748 190, 120 225, 60 160 C 30 128, 90 70, 170 52" fill="none" stroke="#C8321E" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></h1>
@@ -282,7 +300,7 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
   </figure>
 </header>
 
-<!-- 2 · FILMMAKER -->
+<!-- FILMMAKER -->
 <section class="scene" id="filmmaker" aria-labelledby="h-filmmaker">
   <span class="sc-no l" aria-hidden="true">2</span><span class="sc-no r" aria-hidden="true">2</span>
   <div class="wrap">
@@ -297,9 +315,7 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
         <p>We meet RAJESH SAHU, known on screen as VAJRA. A Computer Science graduate from IIT Kanpur, he spent five years in the tech industry before choosing cinema full-time. Engineering taught him to plan carefully, solve problems on the ground and lead a team to a deadline. A trained hip-hop dancer and choreographer who competed on stage, he brings rhythm and movement to every scene and song he stages.</p>
         <div class="dialogue">
           <span class="who">VAJRA</span>
-          I am drawn to stories built around unusual ideas with deeply human consequences.
-          <span class="paren">(beat)</span>
-          For me, the strongest cinematic moments come when an extraordinary premise reveals something ordinary and true about love, loss, belonging or human connection.
+          I didn't leave a software career to make a film anyone else could make.
         </div>
         <div class="facts">
           <div><b>MATTI</b> — taken from writing through post-production; winner of three awards at the Mumbai International Cine Awards 2026.</div>
@@ -312,28 +328,9 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
   </div>
 </section>
 
-<!-- 3 · APPROACH -->
-<section class="scene" id="approach" aria-labelledby="h-approach" style="padding-top:24px">
-  <span class="sc-no l" aria-hidden="true" style="top:28px">3</span><span class="sc-no r" aria-hidden="true" style="top:28px">3</span>
-  <div class="wrap">
-    <p class="slug">INT. THE DIRECTOR'S NOTEBOOK — CONTINUOUS</p>
-    <h2 class="big" id="h-approach">ORDINARY THINGS. UNUSUAL RULES.<br>HUMAN CONSEQUENCES.</h2>
-    <p class="pattern">My stories take something familiar, introduce one unusual rule, and follow its emotional consequences. In <b>MATTI</b>, every home must give an equal handful of soil, rich or poor. In <b>SPARSHA</b>, a forest's laws force two people to confront time, separation and love.</p>
-    <table class="shotlist">
-      <thead><tr><th scope="col">SHOT</th><th scope="col">PRINCIPLE</th><th scope="col">IN PRACTICE</th></tr></thead>
-      <tbody>
-        <tr><td>01</td><td>STORY BEFORE SPECTACLE</td><td>A scene must work emotionally before camera, edit or music lift it.</td></tr>
-        <tr><td>02</td><td>VISUALS BEYOND DIALOGUE</td><td>In MATTI, community is shown by hands mixing soil, not by a speech about it.</td></tr>
-        <tr><td>03</td><td>PERFORMANCES THAT FEEL REAL</td><td>Children who behave like children; a sculptor who says less than he feels.</td></tr>
-        <tr><td>04</td><td>COMMERCIAL IMPACT WITH PURPOSE</td><td>Big moments grow from character, so humour, tension and payoff feel earned.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- 4 · MATTI -->
+<!-- MATTI -->
 <section class="scene" id="matti" aria-labelledby="h-matti">
-  <span class="sc-no l" aria-hidden="true">4</span><span class="sc-no r" aria-hidden="true">4</span>
+  <span class="sc-no l" aria-hidden="true">3</span><span class="sc-no r" aria-hidden="true">3</span>
   <div class="wrap">
     <p class="slug">EXT. COLONY STREET — GANESH CHATURTHI — DAY</p>
     <div class="matti-head"><h2 class="big" id="h-matti">MATTI</h2><span class="te" lang="te">మట్టి</span></div>
@@ -344,7 +341,7 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
       <li><b>WINNER</b> · Best Telugu Film · Mumbai International Cine Awards 2026</li>
       <li><b>OFFICIAL SELECTION</b> · Satyajit Ritwik Mrinal International Kolkata Film Festival (SRMIKFF), 5th Edition</li>
     </ul>
-    <div class="meta"><span>GENRE: Emotional Drama / Family</span><span>LANGUAGE: Telugu</span><span>RUNTIME: 21 min 51 s</span><span>YEAR: 2026</span></div>
+    <div class="meta"><span>GENRE: Emotional Drama / Family</span><span>LANGUAGE: Telugu (English subtitles)</span><span>RUNTIME: 21 min 51 s</span><span>YEAR: 2026</span></div>
     <div class="matti-grid">
       <div>
         <p>A group of children set out to make a grand Ganesh idol for their neighbourhood with barely enough money. A traditional clay sculptor offers them an unusual solution: bring one handful of soil from every home.</p>
@@ -367,36 +364,78 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
       <figure class="print t2"><img src="img/matti-four-boys.jpg" alt="MATTI: four boys smiling together under the workshop lights" width="1600" height="678" loading="lazy" style="--ar:16/10"><figcaption>after: the children change the room</figcaption></figure>
     </div>
 
-        <h3 class="slug" style="margin-top:96px;margin-bottom:0">INT. RAGHAVAYYA'S WORKSHOP — DAY</h3>
-    <h2 class="big" style="margin-top:12px;margin-bottom:0">LET THE AUDIENCE DISCOVER THE EMOTION.</h2>
-    <p style="max-width:640px;color:var(--ink-2)">Built on one contrast: a lively group of children, and a restrained, inward-looking sculptor.</p>
-    <div class="notes3">
-      <div>
-        <figure class="print t1"><img src="img/matti-raghavayya.jpg" alt="MATTI: Raghavayya holds a clay bowl in his workshop, background soft" width="1600" height="678" loading="lazy" style="object-position:58% 40%"></figure>
-        <div class="n">DIRECTOR'S NOTE 1</div>
-        <h3>CHARACTER THROUGH COMPOSITION</h3>
-        <p>The workshop is an enclosed, quieter world set against the lively street outside: the space shows his emotional distance.</p>
-      </div>
-      <div>
-        <figure class="print t2"><img src="img/matti-hands-soil.jpg" alt="MATTI: many hands mixing soil from different homes in one bowl" width="1600" height="678" loading="lazy" style="object-position:58% 50%"></figure>
-        <div class="n">DIRECTOR'S NOTE 2</div>
-        <h3>MEANING THROUGH ACTION</h3>
-        <p>Every household gives an equal handful of soil. Their differences become one creation: community shown in action, not explained in dialogue.</p>
-      </div>
-      <div>
-        <figure class="print t3"><img src="img/matti-veiled-idol.jpg" alt="MATTI: the unfinished idol veiled in a soil-stained cloth" width="1600" height="678" loading="lazy" style="object-position:50% 60%"></figure>
-        <div class="n">DIRECTOR'S NOTE 3</div>
-        <h3>RESTRAINT BEFORE RELEASE</h3>
-        <p>From humour and noise toward silence. Music, framing and performance let key moments land without exaggeration.</p>
-      </div>
-    </div>
-    <p class="transition">MATCH CUT TO:</p>
+    <p class="transition">CUT TO BLACK.</p>
   </div>
 </section>
 
-<!-- 5 · BEHIND THE SCENES -->
-<section class="scene" id="bts" aria-labelledby="h-bts" style="padding-top:24px">
-  <span class="sc-no l" aria-hidden="true" style="top:28px">5</span><span class="sc-no r" aria-hidden="true" style="top:28px">5</span>
+<!-- SPARSHA (NIGHT) -->
+<section class="scene night" id="sparsha" aria-labelledby="h-sparsha">
+  <span class="sc-no l" aria-hidden="true">4</span><span class="sc-no r" aria-hidden="true">4</span>
+  <div class="wrap">
+    <p class="slug">EXT. THE FOREST THRESHOLD — MAHALAYA AMAVASYA — NIGHT</p>
+    <div class="sp-title">
+      <div class="te" lang="te">స్పర్శ</div>
+      <div style="display:flex;align-items:baseline;gap:24px;flex-wrap:wrap"><h2 class="big" id="h-sparsha" style="margin:0">SPARSHA</h2><span class="label sp-status">FEATURE · SCRIPT READY · SEEKING PRODUCING PARTNER</span></div>
+    </div>
+    <div class="redline" aria-hidden="true"></div>
+    <figure class="sp-strip">
+      <img src="img/sp-procession.jpg" alt="Concept art: at dusk, villagers and a drummer watch cattle with bells walk past torches across a red line into a dark forest" width="1800" height="753" loading="lazy">
+      <figcaption>CONCEPT ART — MAHALAYA AMAVASYA: THE CATTLE WALK INTO THE FOREST</figcaption>
+    </figure>
+    <div class="sp-grid">
+      <div>
+        <p style="font-size:20px">A young bell-maker disappears into a forbidden forest and returns twenty-one years later without having aged a day.</p>
+        <p style="color:#D3D8CF">His mother has grown old. His friends are middle-aged. And the woman he loved, someone he has never once touched, is missing. A love that has waited twenty-one years now has to face a reunion that time may not allow.</p>
+        <div class="titlecard">
+          <span class="label">(TITLE CARD)</span>
+          <p style="font-size:19px;margin:8px 0 0">What happens when the people you love have lived twenty-one years without you, but for you, almost no time has passed?</p>
+        </div>
+        <p class="label" style="margin-top:28px">WRITTEN &amp; TO BE DIRECTED BY VAJRA · TELUGU · FOLKLORE / ROMANCE / EMOTIONAL DRAMA</p>
+      </div>
+      <figure class="print t2"><img src="img/sp-village-dusk.jpg" alt="Concept art: a village at dusk beside a dark forest wall, cattle grazing near the threshold" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:28% 50%"><figcaption>CONCEPT ART — THE VILLAGE AND THE FOREST</figcaption></figure>
+    </div>
+
+    <div class="theatre">
+      <h3>MADE FOR A FULL THEATRE</h3>
+      <p>SPARSHA is a love story first, told on a scale a packed hall can feel: a hero to root for, a mother who never stopped waiting, the humour of four old friends, songs and dance, raw stick fights, and a powerful man who wants to own what the forest hides.</p>
+      <dl>
+        <div><dt>AUDIENCE</dt><dd>Families and young audiences across Andhra Pradesh and Telangana, with a folklore hook that can travel beyond them.</dd></div>
+        <div><dt>SONGS &amp; DANCE</dt><dd>Staged by VAJRA, a trained dancer and choreographer, so the songs carry the story forward.</dd></div>
+        <div><dt>PRODUCTION</dt><dd>Set largely in one village and planned around locations near Vizag.</dd></div>
+      </dl>
+    </div>
+    <h3 class="slug" style="margin-top:96px;margin-bottom:0">EXT. THE VILLAGE, BY THE FOREST — CONTINUOUS</h3>
+    <h2 class="big" style="margin-top:12px">THE FOREST CREATES THE MYSTERY.<br>PEOPLE CREATE THE EMOTION.</h2>
+    <p style="max-width:760px;color:#D3D8CF">The forest drives the story, but its heart is a love that has never known touch: Yugandhar, Meena, and the people who waited twenty-one years for him.</p>
+    <table class="craft">
+      <thead><tr><th scope="col">DEPARTMENT</th><th scope="col">APPROACH</th></tr></thead>
+      <tbody>
+        <tr><td>WORLD</td><td>A believable village and its traditions, against an ancient forest whose mystery stays unexplained.</td></tr>
+        <tr><td>PERFORMANCE</td><td>Grounded characters whose relationships give meaning to the extraordinary premise.</td></tr>
+        <tr><td>VISUAL LANGUAGE</td><td>One consistent colour world, restrained compositions, deliberate contrasts of isolation and connection.</td></tr>
+        <tr><td>SOUND &amp; MUSIC</td><td>Organic village ambience, recurring bells, and a score that builds to earned moments.</td></tr>
+      </tbody>
+    </table>
+    <div class="concepts four">
+      <figure class="print t3"><img src="img/sp-reaching-hands.jpg" alt="Concept art: at a firelit ritual dance, two rows of dancers reach toward each other, hands never meeting" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:50% 45%"><figcaption>CONCEPT — NEVER TOUCHED</figcaption></figure>
+      <figure class="print t1"><img src="img/sp-bellmaker.jpg" alt="Concept art: an old mother sits in a bell-maker's workshop beneath hanging bells, tally marks on the wall" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:62% 60%"><figcaption>CONCEPT — THE BELL-MAKER'S HOME</figcaption></figure>
+      <figure class="print t2"><img src="img/sp-teacher.jpg" alt="Concept art: an old schoolteacher sits before a wall covered in chalk equations" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:35% 50%"><figcaption>CONCEPT — THE SCHOOLTEACHER</figcaption></figure>
+      <figure class="print t3"><img src="img/sp-festival.jpg" alt="Concept art: villagers preparing for a festival, a dancer painting his face blue" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:30% 55%"><figcaption>CONCEPT — FESTIVAL MORNING</figcaption></figure>
+    </div>
+    <div class="inquiry">
+      <p><span class="label" style="color:var(--brass);font-weight:700">SCRIPT STATUS</span><br>The bound script of SPARSHA is ready: a complete screenplay with dialogue. I am now looking for a producing partner.</p>
+      <div class="ask">
+        <a class="stamp brass" href="https://wa.me/917844881976?text=Hello%20VAJRA%2C%20I%20would%20like%20to%20read%20the%20synopsis%20of%20SPARSHA." target="_blank" rel="noopener">GET THE SYNOPSIS ON WHATSAPP →</a>
+        <a class="alt" href="mailto:rajeshsahuiitk@gmail.com?subject=SPARSHA%20%E2%80%94%20synopsis%20request">or request it by email</a>
+      </div>
+    </div>
+    <p style="text-align:right;margin-top:24px"><span class="note">my feature debut.</span></p>
+  </div>
+</section>
+
+<!-- BEHIND THE SCENES -->
+<section class="scene" id="bts" aria-labelledby="h-bts" >
+  <span class="sc-no l" aria-hidden="true">5</span><span class="sc-no r" aria-hidden="true">5</span>
   <div class="wrap">
     <p class="slug">EXT. MATTI LOCATION — WRAP — DUSK</p>
     <div class="two">
@@ -420,67 +459,36 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
         <figure class="print t4"><img src="img/bts-music.jpg" alt="Post-production music session in a dark studio" width="1600" height="900" loading="lazy" style="--ar:4/3"><figcaption>post: the music session</figcaption></figure>
       </div>
     </div>
-    <p class="transition">CUT TO BLACK.</p>
-  </div>
-</section>
-
-<!-- 6 · SPARSHA (NIGHT) -->
-<section class="scene night" id="sparsha" aria-labelledby="h-sparsha">
-  <span class="sc-no l" aria-hidden="true">6</span><span class="sc-no r" aria-hidden="true">6</span>
-  <div class="wrap">
-    <p class="slug">EXT. THE FOREST THRESHOLD — MAHALAYA AMAVASYA — NIGHT</p>
-    <div class="sp-title">
-      <div class="te" lang="te">స్పర్శ</div>
-      <div style="display:flex;align-items:baseline;gap:24px;flex-wrap:wrap"><h2 class="big" id="h-sparsha" style="margin:0">SPARSHA</h2><span class="label">FEATURE · IN DEVELOPMENT</span></div>
-    </div>
-    <div class="redline" aria-hidden="true"></div>
-    <figure class="sp-strip">
-      <img src="img/sp-procession.jpg" alt="Concept art: at dusk, villagers and a drummer watch cattle with bells walk past torches across a red line into a dark forest" width="1800" height="753" loading="lazy">
-      <figcaption>CONCEPT ART — MAHALAYA AMAVASYA: THE CATTLE WALK INTO THE FOREST</figcaption>
-    </figure>
-    <div class="sp-grid">
+        <h3 class="slug" style="margin-top:96px;margin-bottom:0">INT. RAGHAVAYYA'S WORKSHOP — DAY</h3>
+    <h2 class="big" style="margin-top:12px;margin-bottom:0">LET THE AUDIENCE DISCOVER THE EMOTION.</h2>
+    <p style="max-width:640px;color:var(--ink-2)">Built on one contrast: a lively group of children, and a restrained, inward-looking sculptor.</p>
+    <div class="notes3">
       <div>
-        <p style="font-size:20px">A young bell-maker disappears into a forbidden forest and returns twenty-one years later without having aged a day.</p>
-        <p style="color:#D3D8CF">His mother has grown old. His friends are middle-aged. And the woman he loved, someone he has never once touched, is missing. A love that has waited twenty-one years now has to face a reunion that time may not allow.</p>
-        <div class="titlecard">
-          <span class="label">(TITLE CARD)</span>
-          <p style="font-size:19px;margin:8px 0 0">What happens when the people you love have lived twenty-one years without you, but for you, almost no time has passed?</p>
-        </div>
-        <p class="label" style="margin-top:28px">WRITTEN &amp; TO BE DIRECTED BY VAJRA · TELUGU · FOLKLORE / ROMANCE / EMOTIONAL DRAMA</p>
+        <figure class="print t1"><img src="img/matti-raghavayya.jpg" alt="MATTI: Raghavayya holds a clay bowl in his workshop, background soft" width="1600" height="678" loading="lazy" style="object-position:58% 40%"></figure>
+        <div class="n">DIRECTOR'S NOTE 1</div>
+        <h3>CHARACTER THROUGH COMPOSITION</h3>
+        <p>The workshop is an enclosed, quieter world set against the lively street outside: the space shows his emotional distance.</p>
       </div>
-      <figure class="print t2"><img src="img/sp-village-dusk.jpg" alt="Concept art: a village at dusk beside a dark forest wall, cattle grazing near the threshold" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:28% 50%"><figcaption>CONCEPT ART — THE VILLAGE AND THE FOREST</figcaption></figure>
+      <div>
+        <figure class="print t2"><img src="img/matti-hands-soil.jpg" alt="MATTI: many hands mixing soil from different homes in one bowl" width="1600" height="678" loading="lazy" style="object-position:58% 50%"></figure>
+        <div class="n">DIRECTOR'S NOTE 2</div>
+        <h3>MEANING THROUGH ACTION</h3>
+        <p>Every household gives an equal handful of soil. Their differences become one creation: community shown in action, not explained in dialogue.</p>
+      </div>
+      <div>
+        <figure class="print t3"><img src="img/matti-veiled-idol.jpg" alt="MATTI: the unfinished idol veiled in a soil-stained cloth" width="1600" height="678" loading="lazy" style="object-position:50% 60%"></figure>
+        <div class="n">DIRECTOR'S NOTE 3</div>
+        <h3>RESTRAINT BEFORE RELEASE</h3>
+        <p>From humour and noise toward silence. Music, framing and performance let key moments land without exaggeration.</p>
+      </div>
     </div>
-
-    <h3 class="slug" style="margin-top:96px;margin-bottom:0">EXT. THE VILLAGE, BY THE FOREST — CONTINUOUS</h3>
-    <h2 class="big" style="margin-top:12px">THE FOREST CREATES THE MYSTERY.<br>PEOPLE CREATE THE EMOTION.</h2>
-    <p style="max-width:760px;color:#D3D8CF">The forest drives the story, but its heart is a love that has never known touch: Yugandhar, Meena, and the people who waited twenty-one years for him.</p>
-    <table class="craft">
-      <thead><tr><th scope="col">DEPARTMENT</th><th scope="col">APPROACH</th></tr></thead>
-      <tbody>
-        <tr><td>WORLD</td><td>A believable village and its traditions, against an ancient forest whose mystery stays unexplained.</td></tr>
-        <tr><td>PERFORMANCE</td><td>Grounded characters whose relationships give meaning to the extraordinary premise.</td></tr>
-        <tr><td>VISUAL LANGUAGE</td><td>One consistent colour world, restrained compositions, deliberate contrasts of isolation and connection.</td></tr>
-        <tr><td>SOUND &amp; MUSIC</td><td>Organic village ambience, recurring bells, and a score that builds to earned moments.</td></tr>
-        <tr><td>AUDIENCE</td><td>Curiosity draws them in. Love, longing and connection stay after it ends.</td></tr>
-      </tbody>
-    </table>
-    <div class="concepts four">
-      <figure class="print t3"><img src="img/sp-reaching-hands.jpg" alt="Concept art: at a firelit ritual dance, two rows of dancers reach toward each other, hands never meeting" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:50% 45%"><figcaption>CONCEPT — NEVER TOUCHED</figcaption></figure>
-      <figure class="print t1"><img src="img/sp-bellmaker.jpg" alt="Concept art: an old mother sits in a bell-maker's workshop beneath hanging bells, tally marks on the wall" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:62% 60%"><figcaption>CONCEPT — THE BELL-MAKER'S HOME</figcaption></figure>
-      <figure class="print t2"><img src="img/sp-teacher.jpg" alt="Concept art: an old schoolteacher sits before a wall covered in chalk equations" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:35% 50%"><figcaption>CONCEPT — THE SCHOOLTEACHER</figcaption></figure>
-      <figure class="print t3"><img src="img/sp-festival.jpg" alt="Concept art: villagers preparing for a festival, a dancer painting his face blue" width="1800" height="753" loading="lazy" style="--ar:4/3;object-position:30% 55%"><figcaption>CONCEPT — FESTIVAL MORNING</figcaption></figure>
-    </div>
-    <div class="inquiry">
-      <p><span class="label" style="color:var(--brass);font-weight:700">SCRIPT STATUS</span><br>The bound script of SPARSHA is ready: a complete screenplay with dialogue. The project is open to discussions with producing partners.</p>
-      <a class="stamp brass" href="mailto:rajeshsahuiitk@gmail.com?subject=SPARSHA%20%E2%80%94%20synopsis%20request">REQUEST THE SYNOPSIS →</a>
-    </div>
-    <p style="text-align:right;margin-top:24px"><span class="note">my feature debut.</span></p>
+    <p class="transition">CUT TO:</p>
   </div>
 </section>
 
-<!-- 7 · OTHER STORIES -->
+<!-- OTHER STORIES -->
 <section class="scene" id="development" aria-labelledby="h-dev" style="padding-top:72px;padding-bottom:48px">
-  <span class="sc-no l" aria-hidden="true" style="top:76px">7</span><span class="sc-no r" aria-hidden="true" style="top:76px">7</span>
+  <span class="sc-no l" aria-hidden="true" style="top:76px">6</span><span class="sc-no r" aria-hidden="true" style="top:76px">6</span>
   <div class="wrap">
     <p class="slug">INT. THE WRITERS' ROOM — LATE NIGHT</p>
     <h2 class="big" id="h-dev" style="font-size:clamp(24px,2.6vw,32px)">OTHER STORIES ON THE DESK</h2>
@@ -499,9 +507,9 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
   </div>
 </section>
 
-<!-- 8 · CONTACT -->
+<!-- CONTACT -->
 <section class="scene" id="contact" aria-labelledby="h-contact" style="padding-top:24px">
-  <span class="sc-no l" aria-hidden="true" style="top:28px">8</span><span class="sc-no r" aria-hidden="true" style="top:28px">8</span>
+  <span class="sc-no l" aria-hidden="true" style="top:28px">7</span><span class="sc-no r" aria-hidden="true" style="top:28px">7</span>
   <div class="wrap">
     <p class="slug">EXT. TELUGU CINEMA — THE NEXT REEL — DAWN</p>
     <div class="contact">
@@ -511,11 +519,12 @@ footer{border-top:1px solid var(--rule);padding:28px;text-align:center;font-size
           <span class="who">VAJRA</span>
           I want to make cinema that is accessible in its storytelling, distinctive in its ideas and lasting in its emotional impact.
           <span class="paren">(beat)</span>
-          With MATTI completed and awarded, I am developing SPARSHA as my feature directorial debut. I welcome conversations with producers interested in bringing this story to the screen.
+          With MATTI completed and awarded, I am ready to direct SPARSHA, my feature debut. The script is complete, and I am looking for a producer to bring it to the screen with.
         </div>
         <dl>
           <dt>EMAIL</dt><dd><a href="mailto:rajeshsahuiitk@gmail.com?subject=Hello%20VAJRA">rajeshsahuiitk@gmail.com</a></dd>
           <dt>SPARSHA</dt><dd><a href="mailto:rajeshsahuiitk@gmail.com?subject=SPARSHA%20%E2%80%94%20synopsis%20request">Request the synopsis</a></dd>
+          <dt>WHATSAPP</dt><dd><a href="https://wa.me/917844881976" target="_blank" rel="noopener">Message VAJRA</a></dd>
           <dt>PHONE</dt><dd><a href="tel:+917844881976">+91 78448 81976</a></dd>
           <dt>LOCATION</dt><dd>Vizag, Andhra Pradesh</dd>
           <dt>WATCH MATTI</dt><dd><a href="https://youtu.be/qKjHq8FT0HE" target="_blank" rel="noopener">youtu.be/qKjHq8FT0HE</a></dd>
